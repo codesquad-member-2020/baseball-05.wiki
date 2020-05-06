@@ -60,20 +60,14 @@
 
 # POST /api/games
 팀 선택 확인
+- 성공 응답 코드 201
+- 실패 응답 코드 400
 
 ### REQUEST BODY
-```
-{
-	"isNewGame" : true
-}
-```
+없음
 
 ### RESPONSE BODY
-```
-{
-    "url": "/mock/matches"
-}
-```
+없음
 
 # PATCH /api/games
 게임 종료
@@ -85,9 +79,9 @@
 }
 ```
 ### RESPONSE HEADER
-성공 시 응답코드 204(NO_CONTENT)
+- 성공 응답코드 204(NO_CONTENT)
 
-없는 ID로 요청 시 응답코드 400(BAD REQUEST)
+- 없는 ID로 요청 시 응답코드 400(BAD REQUEST)
 
 ### RESPONSE BODY
 없음 
@@ -109,8 +103,8 @@
             "hit": 0,
             "pitcher": true
         },
-        "offense": false,
-        "userTeam": true
+        "userTeam": true,
+        "offense": false
     },
     "awayTeam": {
         "name": "Marvel",
@@ -121,16 +115,17 @@
             "hit": 0,
             "pitcher": true
         },
-        "offense": true,
-        "userTeam": false
+        "userTeam": false,
+        "offense": true
     },
     "inning": {
         "inning": 2,
         "half": "초",
         "offenseOrDefense": "수비",
-        "plate": [
+        "plates": [
             {
                 "plate": 6,
+                "out": 1,
                 "batter": {
                     "name": "김광진",
                     "mount": 1,
@@ -172,6 +167,7 @@
             },
             {
                 "plate": 7,
+                "out": 1,
                 "batter": {
                     "name": "이용대",
                     "mount": 2,
@@ -193,16 +189,6 @@
                         "decision": "스트라이크",
                         "strike": 2,
                         "ball": 1
-                    },
-                    {
-                        "decision": "스트라이크",
-                        "strike": 3,
-                        "ball": 1
-                    },
-                    {
-                        "decision": "아웃!",
-                        "strike": 0,
-                        "ball": 0
                     }
                 ]
             }
@@ -214,13 +200,6 @@
 
 # POST /api/games/rounds/pitch (수정 중)
 현황판(한 번 시구 후 화면)
-
-### REQUEST BODY
-```
-{
-	"isNewGame" : true
-}
-```
 
 ### RESPONSE BODY
 ```
@@ -234,8 +213,8 @@
             "hit": 0,
             "pitcher": true
         },
-        "offense": false,
-        "userTeam": true
+        "userTeam": true,
+        "offense": false
     },
     "awayTeam": {
         "name": "Marvel",
@@ -246,8 +225,8 @@
             "hit": 0,
             "pitcher": true
         },
-        "offense": true,
-        "userTeam": false
+        "userTeam": false,
+        "offense": true
     },
     "inning": {
         "inning": 2,
