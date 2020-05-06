@@ -155,7 +155,156 @@
 
 ### RESPONSE BODY
 ```
-{
-    "url": "/mock/matches"
-}
+[
+  {
+    "team": "Captain",
+    "isOffense": false,
+    "currentPlayer": "류현진",
+    "roundRecords": [
+      {
+        "player": "김광진",
+        "mounts": 1,
+        "hits": 1,
+        "outs": 0,
+        "average": 1
+      },
+      {
+        "player": "이동규",
+        "mounts": 1,
+        "hits": 0,
+        "outs": 1,
+        "average": 1
+      },
+      {
+        "player": "김진수",
+        "mounts": 1,
+        "hits": 0,
+        "outs": 1,
+        "average": 1
+      },
+      {
+        "player": "박영권",
+        "mounts": 1,
+        "hits": 1,
+        "outs": 0,
+        "average": 1
+      },
+      {
+        "player": "추진수",
+        "mounts": 1,
+        "hits": 1,
+        "outs": 0,
+        "average": 1
+      },
+      {
+        "player": "이용대",
+        "mounts": 1,
+        "hits": 0,
+        "outs": 1,
+        "average": 1
+      },
+      {
+        "player": "류현진",
+        "mounts": 1,
+        "hits": 0,
+        "outs": 1,
+        "average": 1
+      },
+      {
+        "player": "최동수",
+        "mounts": 1,
+        "hits": 0,
+        "outs": 1,
+        "average": 1
+      },
+      {
+        "player": "한양범",
+        "mounts": 1,
+        "hits": 1,
+        "outs": 0,
+        "average": 1
+      }
+    ],
+    "totals": {
+      "hits": 4,
+      "outs": 5,
+      "mounts": 9
+    }
+  },
+  {
+    "team": "Marvel",
+    "isOffense": true,
+    "currentPlayer": "최동수",
+    "roundRecords": [
+      {
+        "player": "김광진",
+        "mounts": 1,
+        "hits": 1,
+        "outs": 0,
+        "average": 1
+      },
+      {
+        "player": "이동규",
+        "mounts": 1,
+        "hits": 0,
+        "outs": 1,
+        "average": 1
+      },
+      {
+        "player": "김진수",
+        "mounts": 1,
+        "hits": 0,
+        "outs": 1,
+        "average": 1
+      },
+      {
+        "player": "박영권",
+        "mounts": 1,
+        "hits": 1,
+        "outs": 0,
+        "average": 1
+      },
+      {
+        "player": "추진수",
+        "mounts": 1,
+        "hits": 1,
+        "outs": 0,
+        "average": 1
+      },
+      {
+        "player": "이용대",
+        "mounts": 1,
+        "hits": 0,
+        "outs": 1,
+        "average": 1
+      },
+      {
+        "player": "류현진",
+        "mounts": 1,
+        "hits": 0,
+        "outs": 1,
+        "average": 1
+      },
+      {
+        "player": "최동수",
+        "mounts": 1,
+        "hits": 0,
+        "outs": 1,
+        "average": 1
+      },
+      {
+        "player": "한양범",
+        "mounts": 1,
+        "hits": 1,
+        "outs": 0,
+        "average": 1
+      }
+    ],
+    "totals": {
+      "hits": 4,
+      "outs": 5,
+      "mounts": 9
+    }
+  }
+]
 ```
