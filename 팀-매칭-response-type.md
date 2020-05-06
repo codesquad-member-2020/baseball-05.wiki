@@ -1,0 +1,22 @@
+```json
+[
+  {
+    "id": 1,
+    "homeTeam": "Marvel",
+    "awayTeam": "Captain",
+    "selectable": true
+  },
+  {
+    "id": 2,
+    "homeTeam": "Tigers",
+    "awayTeam": "Twins",
+    "selectable": true
+  },
+  {
+    "id": 3,
+    "homeTeam": "Dodgers",
+    "awayTeam": "Rockets",
+    "selectable": false
+  }
+]
+```
