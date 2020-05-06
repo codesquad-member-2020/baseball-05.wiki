@@ -234,6 +234,7 @@
         "offenseOrDefense": "수비",
         "plates": {
             "plate": 6,
+            "out": 1,
             "batter": {
                 "name": "김광진",
                 "mount": 1,
