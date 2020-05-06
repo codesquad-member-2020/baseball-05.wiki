@@ -81,9 +81,20 @@
 ### REQUEST BODY
 ```
 {
-	"isNewGame" : true
+	"gameId" : 1
 }
 ```
+### RESPONSE HEADER
+성공 시 응답코드 204(NO_CONTENT)
+없는 ID로 요청 시 응답코드 400(BAD REQUEST)
+
+### RESPONSE BODY
+없음 
+
+# GET /api/games/rounds/ready?status=true
+현황판(처음 시구 전 화면)
+- if(status) { 새로운 게임 }
+- else { 이어하기 }
 
 ### RESPONSE BODY
 ```
@@ -92,25 +103,8 @@
 }
 ```
 
-# GET /api/games/rounds/ready
-현황판(게임 시구 시작 화면)
 
-### REQUEST BODY
-```
-{
-	"isNewGame" : true
-}
-```
-
-### RESPONSE BODY
-```
-{
-    "url": "/mock/matches"
-}
-```
-
-
-# POST /api/games/rounds/ready
+# POST /api/games/rounds/pitch
 현황판(한 번 시구 후 화면)
 
 ### REQUEST BODY
@@ -131,13 +125,6 @@
 # GET /api/scores
 게임 점수 상황
 
-### REQUEST BODY
-```
-{
-	"isNewGame" : true
-}
-```
-
 ### RESPONSE BODY
 ```
 {
@@ -148,13 +135,6 @@
 
 # GET /api/rosters
 팀 로스터
-
-### REQUEST BODY
-```
-{
-	"isNewGame" : true
-}
-```
 
 ### RESPONSE BODY
 ```
