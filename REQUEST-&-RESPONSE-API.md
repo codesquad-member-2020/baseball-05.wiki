@@ -86,6 +86,7 @@
 ```
 ### RESPONSE HEADER
 성공 시 응답코드 204(NO_CONTENT)
+
 없는 ID로 요청 시 응답코드 400(BAD REQUEST)
 
 ### RESPONSE BODY
