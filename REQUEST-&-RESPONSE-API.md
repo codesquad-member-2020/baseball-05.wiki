@@ -92,7 +92,7 @@
 ### RESPONSE BODY
 없음 
 
-# GET /api/games/rounds/ready?status=true
+# GET /api/games/rounds/ready?status=true (수정 중)
 현황판(처음 시구 전 화면)
 - if(status) { 새로운 게임 }
 - else { 이어하기 }
@@ -105,7 +105,7 @@
 ```
 
 
-# POST /api/games/rounds/pitch
+# POST /api/games/rounds/pitch (수정 중)
 현황판(한 번 시구 후 화면)
 
 ### REQUEST BODY
@@ -128,9 +128,25 @@
 
 ### RESPONSE BODY
 ```
-{
-    "url": "/mock/matches"
-}
+[
+    {
+        "team": "Tigers",
+        "totalScore": 3,
+        "inningScore": [
+            1,
+            0,
+            2
+        ]
+    },
+    {
+        "team": "twins",
+        "totalScore": 3,
+        "inningScore": [
+            0,
+            3
+        ]
+    }
+]
 ```
 
 
