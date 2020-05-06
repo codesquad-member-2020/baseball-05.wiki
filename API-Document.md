@@ -1,6 +1,6 @@
 # API Document
 
-## TODO-4 API
+## BASEBALL-05 API
 | URL | 메소드 | 설명 | 응답 코드 |
 |--|--|--|:--:|
 | /api/continues| GET | 하던 게임이 존재는가? | 200 |
