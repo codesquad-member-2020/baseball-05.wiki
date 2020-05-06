@@ -1,4 +1,4 @@
-## GET /api/continues
+# GET /api/continues
 진행 중인 게임 팀 이름
 
 ### REQUEST BODY
@@ -11,7 +11,7 @@
 }
 ```
 
-## PUT /api/continues
+# PUT /api/continues
 게임 새로하기, 이어하기 선택
 
 ### REQUEST BODY
@@ -28,7 +28,7 @@
 }
 ```
 
-## GET /api/matches 
+# GET /api/matches 
 대진표
 
 ### REQUEST BODY
@@ -58,7 +58,7 @@
 ]
 ```
 
-## POST /api/games
+# POST /api/games
 팀 선택 확인
 
 ### REQUEST BODY
@@ -75,7 +75,7 @@
 }
 ```
 
-## PATCH /api/games
+# PATCH /api/games
 게임 종료
 
 ### REQUEST BODY
@@ -92,7 +92,7 @@
 }
 ```
 
-## GET /api/games/rounds/ready
+# GET /api/games/rounds/ready
 현황판(게임 시구 시작 화면)
 
 ### REQUEST BODY
@@ -110,7 +110,7 @@
 ```
 
 
-## POST /api/games/rounds/ready
+# POST /api/games/rounds/ready
 현황판(한 번 시구 후 화면)
 
 ### REQUEST BODY
@@ -128,7 +128,7 @@
 ```
 
 
-## GET /api/scores
+# GET /api/scores
 게임 점수 상황
 
 ### REQUEST BODY
@@ -146,7 +146,7 @@
 ```
 
 
-## GET /api/rosters
+# GET /api/rosters
 팀 로스터
 
 ### REQUEST BODY
