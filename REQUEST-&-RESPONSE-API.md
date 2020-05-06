@@ -128,47 +128,85 @@
         "inning": 2,
         "half": "초",
         "offenseOrDefense": "수비",
-        "plate": {
-            "plate": 7,
-            "batter": {
-                "name": "김광진",
-                "mount": 1,
-                "hit": 0,
-                "pitcher": false
+        "plate": [
+            {
+                "plate": 6,
+                "batter": {
+                    "name": "김광진",
+                    "mount": 1,
+                    "hit": 0,
+                    "pitcher": false
+                },
+                "rounds": [
+                    {
+                        "decision": "스트라이크",
+                        "strike": 1,
+                        "ball": 0
+                    },
+                    {
+                        "decision": "볼",
+                        "strike": 1,
+                        "ball": 1
+                    },
+                    {
+                        "decision": "볼",
+                        "strike": 1,
+                        "ball": 2
+                    },
+                    {
+                        "decision": "볼",
+                        "strike": 1,
+                        "ball": 3
+                    },
+                    {
+                        "decision": "스트라이크",
+                        "strike": 2,
+                        "ball": 3
+                    },
+                    {
+                        "decision": "안타!",
+                        "strike": 0,
+                        "ball": 0
+                    }
+                ]
             },
-            "rounds": [
-                {
-                    "decision": "스트라이크",
-                    "strike": 1,
-                    "ball": 0
+            {
+                "plate": 7,
+                "batter": {
+                    "name": "이용대",
+                    "mount": 2,
+                    "hit": 1,
+                    "pitcher": false
                 },
-                {
-                    "decision": "볼",
-                    "strike": 1,
-                    "ball": 1
-                },
-                {
-                    "decision": "볼",
-                    "strike": 1,
-                    "ball": 2
-                },
-                {
-                    "decision": "볼",
-                    "strike": 1,
-                    "ball": 3
-                },
-                {
-                    "decision": "스트라이크",
-                    "strike": 2,
-                    "ball": 3
-                },
-                {
-                    "decision": "안타!",
-                    "strike": 0,
-                    "ball": 0
-                }
-            ]
-        }
+                "rounds": [
+                    {
+                        "decision": "스트라이크",
+                        "strike": 1,
+                        "ball": 0
+                    },
+                    {
+                        "decision": "볼",
+                        "strike": 1,
+                        "ball": 1
+                    },
+                    {
+                        "decision": "스트라이크",
+                        "strike": 2,
+                        "ball": 1
+                    },
+                    {
+                        "decision": "스트라이크",
+                        "strike": 3,
+                        "ball": 1
+                    },
+                    {
+                        "decision": "아웃!",
+                        "strike": 0,
+                        "ball": 0
+                    }
+                ]
+            }
+        ]
     }
 }
 ```
