@@ -100,7 +100,76 @@
 ### RESPONSE BODY
 ```
 {
-    "url": "/mock/matches"
+    "homeTeam": {
+        "name": "Captain",
+        "score": 1,
+        "pitcher": {
+            "name": "최동원",
+            "mount": 39,
+            "hit": 0,
+            "pitcher": true
+        },
+        "offense": false,
+        "userTeam": true
+    },
+    "awayTeam": {
+        "name": "Marvel",
+        "score": 5,
+        "pitcher": {
+            "name": "류현진",
+            "mount": 36,
+            "hit": 0,
+            "pitcher": true
+        },
+        "offense": true,
+        "userTeam": false
+    },
+    "inning": {
+        "inning": 2,
+        "half": "초",
+        "offenseOrDefense": "수비",
+        "plate": {
+            "plate": 7,
+            "batter": {
+                "name": "김광진",
+                "mount": 1,
+                "hit": 0,
+                "pitcher": false
+            },
+            "rounds": [
+                {
+                    "decision": "스트라이크",
+                    "strike": 1,
+                    "ball": 0
+                },
+                {
+                    "decision": "볼",
+                    "strike": 1,
+                    "ball": 1
+                },
+                {
+                    "decision": "볼",
+                    "strike": 1,
+                    "ball": 2
+                },
+                {
+                    "decision": "볼",
+                    "strike": 1,
+                    "ball": 3
+                },
+                {
+                    "decision": "스트라이크",
+                    "strike": 2,
+                    "ball": 3
+                },
+                {
+                    "decision": "안타!",
+                    "strike": 0,
+                    "ball": 0
+                }
+            ]
+        }
+    }
 }
 ```
 
