@@ -12,6 +12,6 @@
 | /api/scores | GET | 게임 점수 상황 | 200 |
 | /api/rosters | GET | 팀 로스터 | 200 |
 
-## [REQUEST & RESPONSE]()
+## [REQUEST & RESPONSE](https://github.com/codesquad-member-2020/baseball-05/wiki/REQUEST-&-RESPONSE-API)
 
 ## [DATA INFORMATION]()
