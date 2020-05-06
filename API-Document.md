@@ -13,3 +13,5 @@
 | /api/rosters | GET | 팀 로스터 | 200 |
 
 ## [REQUEST & RESPONSE]()
+
+## [DATA INFORMATION]()
