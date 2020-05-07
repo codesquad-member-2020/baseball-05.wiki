@@ -1,4 +1,4 @@
-![image](https://i.imgur.com/5ZJXnh9.png)
+![image](https://i.imgur.com/kJBI5u8.png)
 
 # schema.sql
 ```
