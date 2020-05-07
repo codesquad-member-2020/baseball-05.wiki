@@ -64,7 +64,11 @@
 - 실패 응답 코드 400
 
 ### REQUEST BODY
-없음 //수정 - 선택한 팀 정보
+```
+{
+	"teamName" : "tigers"
+}
+```
 
 ### RESPONSE BODY
 없음
