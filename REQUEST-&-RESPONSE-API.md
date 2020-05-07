@@ -86,7 +86,7 @@
 ### RESPONSE BODY
 없음 
 
-# GET /api/games/rounds/ready?status=true (수정 중)
+# GET /api/games/rounds?status=true
 현황판(처음 시구 전 화면)
 - if(status) { 새로운 게임 }
 - else { 이어하기 }
@@ -198,7 +198,7 @@
 ```
 
 
-# POST /api/games/rounds/pitch (수정 중)
+# POST /api/games/rounds
 현황판(한 번 시구 후 화면)
 
 ### RESPONSE BODY
