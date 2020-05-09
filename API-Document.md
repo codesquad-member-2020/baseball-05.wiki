@@ -2,8 +2,6 @@
 ## API
 | URL | 메소드 | 설명 | 응답 코드 |
 |--|--|--|:--:|
-| /api/continues| GET | 진행 중인 게임 팀 이름 | 200 |
-| /api/continues| PUT | 게임 새로하기, 이어하기 선택 | 200 |
 | /api/matches| GET | 대진표 | 200 |
 | /api/games | POST | 팀 선택 확인 | 201 |
 | /api/games | PATCH | 게임 종료 | 204 |
