@@ -188,32 +188,26 @@
     "homeTeam": {
         "name": "Captain",
         "score": 1,
-        "pitcher": {
-            "name": "최동원",
-            "mount": 39,
-            "hit": 0,
-            "pitcher": true
-        },
-        "userTeam": true,
         "offense": false
     },
     "awayTeam": {
         "name": "Marvel",
         "score": 5,
-        "pitcher": {
-            "name": "류현진",
-            "mount": 36,
-            "hit": 0,
-            "pitcher": true
-        },
-        "userTeam": false,
         "offense": true
+    },
+    "pitcher": {
+        "name": "최동원",
+        "mount": 39,
+        "hit": 0,
+        "pitcher": true
     },
     "inning": {
         "inning": 2,
         "half": "초",
-        "offenseOrDefense": "수비",
-        "plates": {
+        "offenseOrDefense": "수비"
+    },
+    "plates": [
+        {
             "plate": 6,
             "out": 1,
             "batter": {
@@ -222,13 +216,14 @@
                 "hit": 0,
                 "pitcher": false
             },
-            "rounds": {
-                "decision": "스트라이크",
-                "strike": 1,
-                "ball": 0
-            }
+            "rounds": 
+                {
+                    "decision": "스트라이크",
+                    "strike": 1,
+                    "ball": 0
+                }
         }
-    }
+    ]
 }
 ```
 
