@@ -1,33 +1,3 @@
-# GET /api/continues
-진행 중인 게임 팀 이름
-
-### REQUEST BODY
-없음
-
-### RESPONSE BODY
-```
-{
-    "teamName": "tigers"
-}
-```
-
-# PUT /api/continues
-게임 새로하기, 이어하기 선택
-
-### REQUEST BODY
-```
-{
-	"isNewGame" : true
-}
-```
-
-### RESPONSE BODY
-```
-{
-    "url": "/mock/matches"
-}
-```
-
 # GET /api/matches 
 대진표
 
@@ -39,21 +9,39 @@
 [
   {
     "id": 1,
-    "homeTeam": "Marvel",
-    "awayTeam": "Captain",
-    "selectable": true
+    "selectable" : false, (방에 들어갈 수 있는지 없는지)
+    "homeTeam : {
+	"teamName" : "Marvel",
+	"userName" : "Ever"
+	}
+    "awayTeam": {
+	"teamName" : "Captain",
+	"userName": "Jason" (NULLABLE)
+	}
   },
   {
     "id": 2,
-    "homeTeam": "Tigers",
-    "awayTeam": "Twins",
-    "selectable": true
+    "selectable" : true,
+    "homeTeam : {
+	"teamName" : "Twins",
+	"userName" : null
+	}
+    "awayTeam": {
+	"teamName" : "Tigers",
+	"userName": "Solar"
+	}
   },
   {
     "id": 3,
-    "homeTeam": "Dodgers",
-    "awayTeam": "Rockets",
-    "selectable": false
+    "selectable" : true,
+    "homeTeam : {
+	"teamName" : "Rockets",
+	"userName" : null
+	}
+    "awayTeam": {
+	"teamName" : "Dodgers",
+	"userName": "Huey"
+	}
   }
 ]
 ```
@@ -90,10 +78,8 @@
 ### RESPONSE BODY
 없음 
 
-# GET /api/games/rounds?status=true
+# GET /api/games/rounds?isOffense=true (요청 보낸 유저가 공격인가 수비인가)
 현황판(처음 시구 전 화면)
-- if(status) { 새로운 게임 }
-- else { 이어하기 }
 
 ### RESPONSE BODY
 ```
@@ -101,108 +87,99 @@
     "homeTeam": {
         "name": "Captain",
         "score": 1,
-        "pitcher": {
-            "name": "최동원",
-            "mount": 39,
-            "hit": 0,
-            "pitcher": true
-        },
-        "userTeam": true,
         "offense": false
     },
     "awayTeam": {
         "name": "Marvel",
         "score": 5,
-        "pitcher": {
-            "name": "류현진",
-            "mount": 36,
-            "hit": 0,
-            "pitcher": true
-        },
-        "userTeam": false,
         "offense": true
+    },
+    "pitcher": {
+        "name": "최동원",
+        "mount": 39,
+        "hit": 0,
+        "pitcher": true
     },
     "inning": {
         "inning": 2,
         "half": "초",
-        "offenseOrDefense": "수비",
-        "plates": [
-            {
-                "plate": 6,
-                "out": 1,
-                "batter": {
-                    "name": "김광진",
-                    "mount": 1,
-                    "hit": 0,
-                    "pitcher": false
-                },
-                "rounds": [
-                    {
-                        "decision": "스트라이크",
-                        "strike": 1,
-                        "ball": 0
-                    },
-                    {
-                        "decision": "볼",
-                        "strike": 1,
-                        "ball": 1
-                    },
-                    {
-                        "decision": "볼",
-                        "strike": 1,
-                        "ball": 2
-                    },
-                    {
-                        "decision": "볼",
-                        "strike": 1,
-                        "ball": 3
-                    },
-                    {
-                        "decision": "스트라이크",
-                        "strike": 2,
-                        "ball": 3
-                    },
-                    {
-                        "decision": "안타!",
-                        "strike": 0,
-                        "ball": 0
-                    }
-                ]
+        "offenseOrDefense": "수비"
+    },
+    "plates": [
+        {
+            "plate": 6,
+            "out": 1,
+            "batter": {
+                "name": "김광진",
+                "mount": 1,
+                "hit": 0,
+                "pitcher": false
             },
-            {
-                "plate": 7,
-                "out": 1,
-                "batter": {
-                    "name": "이용대",
-                    "mount": 2,
-                    "hit": 1,
-                    "pitcher": false
+            "rounds": [
+                {
+                    "decision": "스트라이크",
+                    "strike": 1,
+                    "ball": 0
                 },
-                "rounds": [
-                    {
-                        "decision": "스트라이크",
-                        "strike": 1,
-                        "ball": 0
-                    },
-                    {
-                        "decision": "볼",
-                        "strike": 1,
-                        "ball": 1
-                    },
-                    {
-                        "decision": "스트라이크",
-                        "strike": 2,
-                        "ball": 1
-                    }
-                ]
-            }
-        ]
-    }
+                {
+                    "decision": "볼",
+                    "strike": 1,
+                    "ball": 1
+                },
+                {
+                    "decision": "볼",
+                    "strike": 1,
+                    "ball": 2
+                },
+                {
+                    "decision": "볼",
+                    "strike": 1,
+                    "ball": 3
+                },
+                {
+                    "decision": "스트라이크",
+                    "strike": 2,
+                    "ball": 3
+                },
+                {
+                    "decision": "안타!",
+                    "strike": 0,
+                    "ball": 0
+                }
+            ]
+        },
+        {
+            "plate": 7,
+            "out": 1,
+            "batter": {
+                "name": "이용대",
+                "mount": 2,
+                "hit": 1,
+                "pitcher": false
+            },
+            "rounds": [
+                {
+                    "decision": "스트라이크",
+                    "strike": 1,
+                    "ball": 0
+                },
+                {
+                    "decision": "볼",
+                    "strike": 1,
+                    "ball": 1
+                },
+                {
+                    "decision": "스트라이크",
+                    "strike": 2,
+                    "ball": 1
+                }
+            ]
+        }
+    ]
 }
 ```
 
-
-# POST /api/games/rounds
+# POST /api/games/rounds?isOffense=true (요청 보낸 유저가 공격인가 수비인가)
 현황판(한 번 시구 후 화면)
 
 ### RESPONSE BODY
