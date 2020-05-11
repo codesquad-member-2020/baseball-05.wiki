@@ -48,8 +48,8 @@
 
 # POST /api/games
 팀 선택 확인
-- 성공 응답 코드 201
-- 실패 응답 코드 400
+- 성공 응답 코드 200
+- ~~실패 응답 코드 400~~
 
 ### REQUEST BODY
 ```
@@ -241,6 +241,12 @@
 # GET /api/scores
 게임 점수 상황
 
+### REQUEST PARAM
+
+```
+matchId={matchID}
+```
+
 ### RESPONSE BODY
 ```
 [
@@ -280,8 +286,7 @@
         "player": "김광진",
         "mounts": 1,
         "hits": 1,
-        "outs": 0,
-        "average": 1
+        "outs": 0
       },
       {
         "player": "박영권",
@@ -294,15 +299,9 @@
         "player": "한양범",
         "mounts": 1,
         "hits": 1,
-        "outs": 0,
-        "average": 1
+        "outs": 0
       }
-    ],
-    "totals": {
-      "hits": 4,
-      "outs": 5,
-      "mounts": 9
-    }
+    ]
   },
   {
     "team": "Marvel",
@@ -313,36 +312,27 @@
         "player": "김광진",
         "mounts": 1,
         "hits": 1,
-        "outs": 0,
-        "average": 1
+        "outs": 0
       },
       {
         "player": "이동규",
         "mounts": 1,
         "hits": 0,
-        "outs": 1,
-        "average": 1
+        "outs": 1
       },
       {
         "player": "박영권",
         "mounts": 1,
         "hits": 1,
-        "outs": 0,
-        "average": 1
+        "outs": 0
       },
       {
         "player": "한양범",
         "mounts": 1,
         "hits": 1,
-        "outs": 0,
-        "average": 1
+        "outs": 0
       }
-    ],
-    "totals": {
-      "hits": 4,
-      "outs": 5,
-      "mounts": 9
-    }
+    ]
   }
 ]
 ```
