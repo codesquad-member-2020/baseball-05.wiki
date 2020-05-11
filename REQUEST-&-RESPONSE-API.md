@@ -59,7 +59,17 @@
 ```
 
 ### RESPONSE BODY
-없음
+* 선택완료된 경우
+
+```json
+{ "result" : "success" }
+```
+
+* 선택되지 않은 경우 (존재하지 않는 팀, 이미 선점된 팀)
+
+```json
+{ "result" : "fail" }
+```
 
 # PATCH /api/games
 게임 종료
@@ -87,23 +97,23 @@
     "homeTeam": {
         "name": "Captain",
         "score": 1,
-        "offense": false
+        "isOffense": false
     },
     "awayTeam": {
         "name": "Marvel",
         "score": 5,
-        "offense": true
+        "isOffense": true
     },
     "pitcher": {
         "name": "최동원",
-        "mount": 39,
+        "mounts": 39,
         "hit": 0,
         "pitcher": true
     },
     "inning": {
         "inning": 2,
-        "half": "초",
-        "offenseOrDefense": "수비"
+        "half": "top",
+        "offenseOrDefense": "defense"
     },
     "plates": [
         {
@@ -111,7 +121,7 @@
             "out": 1,
             "batter": {
                 "name": "김광진",
-                "mount": 1,
+                "mounts": 1,
                 "hit": 0,
                 "pitcher": false
             },
