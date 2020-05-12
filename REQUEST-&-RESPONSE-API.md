@@ -97,23 +97,28 @@
     "homeTeam": {
         "name": "Captain",
         "score": 1,
-        "isOffense": false
+        "offense": true
     },
     "awayTeam": {
         "name": "Marvel",
         "score": 5,
-        "isOffense": true
+        "offense": false
     },
-    "pitcher": {
-        "name": "최동원",
-        "mounts": 39,
-        "hit": 0,
-        "pitcher": true
+    "currentPlayers": {
+        "pitcher": {
+            "name": "최동원",
+            "pitches": 39
+        },
+        "batter": {
+            "name": "이용대",
+            "mouts": 2,
+            "hits": 1
+        }
     },
     "inning": {
         "inning": 2,
-        "half": "top",
-        "offenseOrDefense": "defense"
+        "half": "초",
+        "offenseOrDefense": "수비"
     },
     "plates": [
         {
@@ -121,9 +126,8 @@
             "out": 1,
             "batter": {
                 "name": "김광진",
-                "mounts": 1,
-                "hit": 0,
-                "pitcher": false
+                "mouts": 1,
+                "hits": 0
             },
             "rounds": [
                 {
@@ -163,9 +167,8 @@
             "out": 1,
             "batter": {
                 "name": "이용대",
-                "mount": 2,
-                "hit": 1,
-                "pitcher": false
+                "mouts": 2,
+                "hits": 1
             },
             "rounds": [
                 {
@@ -198,40 +201,43 @@
     "homeTeam": {
         "name": "Captain",
         "score": 1,
-        "offense": false
+        "isOffense": false
     },
     "awayTeam": {
         "name": "Marvel",
         "score": 5,
-        "offense": true
+        "isOffense": true
     },
-    "pitcher": {
-        "name": "최동원",
-        "mount": 39,
-        "hit": 0,
-        "pitcher": true
+    "currentPlayers": {
+        "pitcher": {
+            "name": "최동원",
+            "pitches": 39
+        },
+        "batter": {
+            "name": "김광진",
+            "mouts": 1,
+            "hits": 0
+        }
     },
     "inning": {
-        "inning": 2,
+        "id": 2,
         "half": "초",
         "offenseOrDefense": "수비"
     },
     "plates": [
         {
-            "plate": 6,
-            "out": 1,
+            "id": 6,
+            "outs": 1,
             "batter": {
                 "name": "김광진",
-                "mount": 1,
-                "hit": 0,
-                "pitcher": false
+                "mouts": 1,
+                "hits": 0
             },
-            "rounds": 
-                {
-                    "decision": "스트라이크",
-                    "strike": 1,
-                    "ball": 0
-                }
+            "rounds": {
+                "decision": "스트라이크",
+                "strike": 1,
+                "ball": 0
+            }
         }
     ]
 }
