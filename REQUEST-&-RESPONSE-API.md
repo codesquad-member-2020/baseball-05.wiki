@@ -88,22 +88,22 @@
 ### RESPONSE BODY
 없음 
 
-# GET /api/games/rounds?isOffense=true (요청 보낸 유저가 공격인가 수비인가)
+# GET /api/games/rounds
 현황판(처음 시구 전 화면)
 
 ### RESPONSE BODY
 ```
 {
-    "half" : true,
+    "half": true,
     "homeTeam": {
         "name": "Captain",
         "score": 1,
-        "offense": true
+        "isOffense": true
     },
     "awayTeam": {
         "name": "Marvel",
         "score": 5,
-        "offense": false
+        "isOffense": false
     },
     "currentPlayers": {
         "pitcher": {
@@ -117,12 +117,12 @@
         }
     },
     "inning": {
-        "inning": 2
+        "id": 2
     },
     "plates": [
         {
-            "plate": 6,
-            "out": 1,
+            "id": 6,
+            "outs": 1,
             "batter": {
                 "name": "김광진",
                 "mouts": 1,
@@ -162,8 +162,8 @@
             ]
         },
         {
-            "plate": 7,
-            "out": 1,
+            "id": 7,
+            "outs": 1,
             "batter": {
                 "name": "이용대",
                 "mouts": 2,
@@ -191,12 +191,13 @@
 }
 ```
 
-# POST /api/games/rounds?isOffense=true (요청 보낸 유저가 공격인가 수비인가)
+# POST /api/games/rounds
 현황판(한 번 시구 후 화면)
 
 ### RESPONSE BODY
 ```
 {
+    "half": true,
     "homeTeam": {
         "name": "Captain",
         "score": 1,
@@ -219,9 +220,7 @@
         }
     },
     "inning": {
-        "id": 2,
-        "half": "초",
-        "offenseOrDefense": "수비"
+        "id": 2
     },
     "plates": [
         {
