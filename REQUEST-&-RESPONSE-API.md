@@ -94,6 +94,7 @@
 ### RESPONSE BODY
 ```
 {
+    "half" : true,
     "homeTeam": {
         "name": "Captain",
         "score": 1,
@@ -116,9 +117,7 @@
         }
     },
     "inning": {
-        "inning": 2,
-        "half": "초",
-        "offenseOrDefense": "수비"
+        "inning": 2
     },
     "plates": [
         {
