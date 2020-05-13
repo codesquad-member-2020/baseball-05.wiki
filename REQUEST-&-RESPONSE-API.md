@@ -194,53 +194,10 @@
 # POST /api/games/rounds
 현황판(한 번 시구 후 화면)
 
-### RESPONSE BODY
-```
-{
-    "half": true,
-    "homeTeam": {
-        "name": "Captain",
-        "score": 1,
-        "isOffense": false
-    },
-    "awayTeam": {
-        "name": "Marvel",
-        "score": 5,
-        "isOffense": true
-    },
-    "currentPlayers": {
-        "pitcher": {
-            "name": "최동원",
-            "pitches": 39
-        },
-        "batter": {
-            "name": "김광진",
-            "mouts": 1,
-            "hits": 0
-        }
-    },
-    "inning": {
-        "id": 2
-    },
-    "plates": [
-        {
-            "id": 6,
-            "outs": 1,
-            "batter": {
-                "name": "김광진",
-                "mouts": 1,
-                "hits": 0
-            },
-            "rounds": {
-                "decision": "스트라이크",
-                "strike": 1,
-                "ball": 0
-            }
-        }
-    ]
-}
-```
+- 성공 응답코드 201(CREATED)
 
+### RESPONSE BODY
+없음
 
 # GET /api/scores
 게임 점수 상황
