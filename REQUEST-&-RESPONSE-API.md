@@ -62,13 +62,13 @@
 * 선택완료된 경우
 
 ```json
-{ "result" : "success" }
+{ "status" : "success" }
 ```
 
 * 선택되지 않은 경우 (존재하지 않는 팀, 이미 선점된 팀)
 
 ```json
-{ "result" : "fail" }
+{ "status" : "fail" }
 ```
 
 # PATCH /api/games
@@ -198,7 +198,9 @@
 - 성공 응답코드 201(CREATED)
 
 ### RESPONSE BODY
-없음
+```json
+{ "status" : "success" }
+```
 
 # GET /api/scores
 게임 점수 상황
