@@ -94,7 +94,6 @@
 ### RESPONSE BODY
 ```
 {
-    "half": true,
     "homeTeam": {
         "name": "Captain",
         "score": 1,
@@ -112,12 +111,13 @@
         },
         "batter": {
             "name": "이용대",
-            "mouts": 2,
+            "mounts": 2,
             "hits": 1
         }
     },
     "inning": {
-        "id": 2
+        "id": 2,
+        "half": "초"
     },
     "plates": [
         {
@@ -125,7 +125,7 @@
             "outs": 1,
             "batter": {
                 "name": "김광진",
-                "mouts": 1,
+                "mounts": 1,
                 "hits": 0
             },
             "rounds": [
@@ -166,7 +166,7 @@
             "outs": 1,
             "batter": {
                 "name": "이용대",
-                "mouts": 2,
+                "mounts": 2,
                 "hits": 1
             },
             "rounds": [
@@ -187,7 +187,8 @@
                 }
             ]
         }
-    ]
+    ],
+    "isFirstHalf": true
 }
 ```
 
