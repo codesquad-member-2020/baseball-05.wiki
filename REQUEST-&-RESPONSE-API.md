@@ -308,3 +308,7 @@ match 테이블 reset 용 API
 ```
 matchId={matchId}
 ```
+
+### RESPONSE BODY
+
+(무조건 true로 보내고 있는 중)
