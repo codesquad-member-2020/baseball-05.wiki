@@ -298,3 +298,13 @@ matchId={matchID}
   }
 ]
 ```
+
+# PUT /api/admin/resetMatch
+
+match 테이블 reset 용 API
+
+### REQUEST PARAM
+
+```
+matchId={matchId}
+```
