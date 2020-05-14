@@ -71,6 +71,31 @@
 { "status" : "fail" }
 ```
 
+# GET /api/start
+
+매치의 각 두 팀이 유저에게 선택되었다면 Game테이블에 matchID가 셋팅 되고 이를 가지고 게임의 시작여부를 확인해서 알려준다.
+
+### REQUEST PARAM
+
+```
+matchId={matchID}
+```
+
+#### Response Body
+
+* 게임이 시작된 경우
+
+```json
+{ "status" : "success" }
+```
+
+* 게임이 시작되지 않은 경우
+
+```json
+{ "status" : "fail" }
+```
+
+
 # PATCH /api/games
 게임 종료
 
